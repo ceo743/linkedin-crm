@@ -1,21 +1,21 @@
 {
-  "aggiornato": "2026-12-11T17:19:32+01:00",
+  "aggiornato": "2026-12-12T06:30:13+01:00",
   "workshop": {
     "nome": "Workshop Commercialisti",
     "sottotitolo": "Webinar gratuito su Zoom, un'edizione ogni 15 giorni",
-    "data_evento": "2027-01-07",
-    "data_evento_it": "7 gennaio 2027",
+    "data_evento": "2027-01-21",
+    "data_evento_it": "21 gennaio 2027",
     "ora_evento": "18:00",
-    "giorni_mancanti": 27,
+    "giorni_mancanti": 40,
     "iniziato": false,
     "landing": "https://commercialisti.davidecaiazzo.it/",
     "foglio": "https://docs.google.com/spreadsheets/d/1vPM-gHNN3CuocFF3nEwpcwrKv4ND8nZHtrDdWBD17fs/edit"
   },
   "edizione_corrente": {
-    "data": "2027-01-07",
-    "chiave": "2027-01-07",
-    "etichetta": "07/01",
-    "data_it": "giovedì 7 gennaio 2027",
+    "data": "2027-01-21",
+    "chiave": "2027-01-21",
+    "etichetta": "21/01",
+    "data_it": "giovedì 21 gennaio 2027",
     "ora": "18:00",
     "stato": "corrente",
     "raccolta_dal": "2026-12-11",
@@ -28,7 +28,7 @@
     "lead_meta": 0,
     "utm_conferma": 0,
     "utm_altra_edizione": 0,
-    "raccolta_al": "2026-12-11",
+    "raccolta_al": "2026-12-12",
     "giorni_pubblicita": 0,
     "meta": {
       "spesa": 0,
@@ -74,8 +74,8 @@
         "costo_lead_meta": 3.57
       },
       "a_parita": {
-        "fino_al": "2026-09-03",
-        "iscritti": 9,
+        "fino_al": "2026-08-21",
+        "iscritti": 2,
         "da_ads": 0,
         "spesa": 0
       }
@@ -111,7 +111,7 @@
         "costo_lead_meta": 8.51
       },
       "a_parita": {
-        "fino_al": "2026-09-18",
+        "fino_al": "2026-09-05",
         "iscritti": 0,
         "da_ads": 0,
         "spesa": 0
@@ -148,7 +148,7 @@
         "costo_lead_meta": 28.77
       },
       "a_parita": {
-        "fino_al": "2026-10-02",
+        "fino_al": "2026-09-19",
         "iscritti": 0,
         "da_ads": 0,
         "spesa": 0
@@ -185,7 +185,7 @@
         "costo_lead_meta": null
       },
       "a_parita": {
-        "fino_al": "2026-10-16",
+        "fino_al": "2026-10-03",
         "iscritti": 0,
         "da_ads": 0,
         "spesa": 0
@@ -222,7 +222,7 @@
         "costo_lead_meta": null
       },
       "a_parita": {
-        "fino_al": "2026-10-30",
+        "fino_al": "2026-10-17",
         "iscritti": 0,
         "da_ads": 0,
         "spesa": 0
@@ -240,7 +240,7 @@
       "da_ads": 109,
       "da_email": 3,
       "diretti": 10,
-      "spesa": 2125.53,
+      "spesa": 2125.54,
       "costo_per_iscritto": 19.5,
       "lead_meta": 0,
       "utm_conferma": 0,
@@ -248,10 +248,10 @@
       "raccolta_al": "2026-12-10",
       "giorni_pubblicita": 14,
       "meta": {
-        "spesa": 2125.53,
-        "impressions": 116155,
+        "spesa": 2125.54,
+        "impressions": 116157,
         "campagne_sommate": 14,
-        "click": 5211,
+        "click": 5212,
         "ctr": 4.49,
         "cpc": 0.41,
         "cpm": 18.3,
@@ -259,17 +259,17 @@
         "costo_lead_meta": null
       },
       "a_parita": {
-        "fino_al": "2026-11-13",
+        "fino_al": "2026-10-31",
         "iscritti": 0,
         "da_ads": 0,
         "spesa": 0
       }
     },
     {
-      "data": "2027-01-07",
-      "chiave": "2027-01-07",
-      "etichetta": "07/01",
-      "data_it": "giovedì 7 gennaio 2027",
+      "data": "2027-01-21",
+      "chiave": "2027-01-21",
+      "etichetta": "21/01",
+      "data_it": "giovedì 21 gennaio 2027",
       "ora": "18:00",
       "stato": "corrente",
       "raccolta_dal": "2026-12-11",
@@ -282,7 +282,7 @@
       "lead_meta": 0,
       "utm_conferma": 0,
       "utm_altra_edizione": 0,
-      "raccolta_al": "2026-12-11",
+      "raccolta_al": "2026-12-12",
       "giorni_pubblicita": 0,
       "meta": {
         "spesa": 0,
@@ -319,7 +319,7 @@
       "stato": "ACTIVE",
       "in_corsa": true,
       "principale": false,
-      "spesa": 6292.75,
+      "spesa": 6292.82,
       "lead_meta": null,
       "budget_giornaliero": null,
       "inizio": null,
@@ -382,7 +382,7 @@
     "totali": 1090,
     "unici_edizioni_passate": 924,
     "unici_con_edizione_corrente": 929,
-    "edizione_corrente_dei_conteggi": "2027-01-07",
+    "edizione_corrente_dei_conteggi": "2027-01-21",
     "unici_per_edizione_passata": {
       "2026-09-30": 268,
       "2026-10-15": 170,
@@ -392,17 +392,17 @@
       "2026-12-10": 117
     },
     "oggi": 0,
-    "ieri": 25,
+    "ieri": 0,
     "da_ads": 995,
     "da_email": 17,
     "diretti": 78,
-    "righe_di_prova_escluse": 16,
+    "righe_di_prova_escluse": 17,
     "primo_iscritto": "2026-08-19"
   },
   "spesa": {
-    "oggi": 0,
-    "ieri": 103.19,
-    "totale": 9587.37,
+    "oggi": 0.0,
+    "ieri": 0,
+    "totale": 9587.44,
     "tetto": null,
     "residuo": null,
     "budget_giornaliero": 80.0,
@@ -410,13 +410,25 @@
   },
   "costo_per_iscritto": {
     "oggi": null,
-    "ieri": 12.9,
+    "ieri": null,
     "totale": 9.64,
     "edizione_corrente": null,
     "nota": "spesa Meta divisa per gli iscritti col tracciamento ads (utm_source=meta / utm_medium=paid) presenti sul foglio"
   },
   "meta": {
     "oggi": {
+      "spesa": 0.0,
+      "impressions": 0,
+      "reach": 0,
+      "frequency": null,
+      "click": 0,
+      "ctr": null,
+      "cpc": null,
+      "cpm": null,
+      "lead_meta": 0,
+      "costo_lead_meta": null
+    },
+    "ieri": {
       "spesa": 0,
       "impressions": 0,
       "reach": 0,
@@ -429,26 +441,13 @@
       "lead_meta": 0,
       "costo_lead_meta": null
     },
-    "ieri": {
-      "spesa": 103.19,
-      "impressions": 7543,
-      "reach": 0,
-      "frequency": null,
-      "campagne_sommate": 1,
-      "click": 325,
-      "ctr": 4.31,
-      "cpc": 0.32,
-      "cpm": 13.68,
-      "lead_meta": 0,
-      "costo_lead_meta": null
-    },
     "totale": {
-      "spesa": 9587.37,
-      "impressions": 682527,
+      "spesa": 9587.44,
+      "impressions": 682530,
       "reach": null,
       "frequency": null,
       "campagne_sommate": 3,
-      "click": 37131,
+      "click": 37132,
       "ctr": 5.44,
       "cpc": 0.26,
       "cpm": 14.05,
@@ -489,7 +488,7 @@
         "2026-11-12": 6,
         "2026-11-26": 15,
         "2026-12-10": 9,
-        "2027-01-07": 10
+        "2027-01-21": 10
       }
     },
     {
@@ -499,7 +498,7 @@
       "iscritti_edizione_corrente": 1,
       "per_edizione": {
         "2026-12-10": 3,
-        "2027-01-07": 1
+        "2027-01-21": 1
       }
     },
     {
@@ -508,7 +507,7 @@
       "iscritti": 1,
       "iscritti_edizione_corrente": 1,
       "per_edizione": {
-        "2027-01-07": 1
+        "2027-01-21": 1
       }
     },
     {
@@ -3349,7 +3348,7 @@
       "cumulato": 1090,
       "edizione": "2026-12-10",
       "cumulato_edizione": 129,
-      "spesa": 103.19,
+      "spesa": 103.2,
       "per_edizione": {
         "2026-12-10": {
           "iscritti": 13,
@@ -3357,7 +3356,7 @@
           "email": 3,
           "diretti": 2
         },
-        "2027-01-07": {
+        "2027-01-21": {
           "iscritti": 12,
           "ads": 0,
           "email": 1,
@@ -3373,9 +3372,22 @@
       "email": 0,
       "diretti": 0,
       "cumulato": 1090,
-      "edizione": "2027-01-07",
+      "edizione": "2027-01-21",
       "cumulato_edizione": 0,
       "spesa": 0,
+      "per_edizione": {}
+    },
+    {
+      "data": "2026-12-12",
+      "etichetta": "12/12",
+      "iscritti": 0,
+      "ads": 0,
+      "email": 0,
+      "diretti": 0,
+      "cumulato": 1090,
+      "edizione": "2027-01-21",
+      "cumulato_edizione": 0,
+      "spesa": 0.0,
       "per_edizione": {}
     }
   ],
@@ -3385,9 +3397,9 @@
     "senza_link": 18,
     "per_edizione": [
       {
-        "chiave": "2027-01-07",
-        "etichetta": "07/01",
-        "data_it": "giovedì 7 gennaio 2027",
+        "chiave": "2027-01-21",
+        "etichetta": "21/01",
+        "data_it": "giovedì 21 gennaio 2027",
         "stato": "corrente",
         "righe": [
           {
@@ -3525,9 +3537,9 @@
           },
           {
             "tipo": "ads",
-            "chiave": "unica-01-f24",
-            "utm_content": "unica-01-f24",
-            "nome": "unica-01-f24",
+            "chiave": "unica-07-fatture-estere",
+            "utm_content": "unica-07-fatture-estere",
+            "nome": "unica-07-fatture-estere",
             "inserzioni": [],
             "campagne": [],
             "dal": null,
@@ -3541,9 +3553,9 @@
           },
           {
             "tipo": "ads",
-            "chiave": "unica-07-fatture-estere",
-            "utm_content": "unica-07-fatture-estere",
-            "nome": "unica-07-fatture-estere",
+            "chiave": "unica-01-f24",
+            "utm_content": "unica-01-f24",
+            "nome": "unica-01-f24",
             "inserzioni": [],
             "campagne": [],
             "dal": null,
@@ -3573,7 +3585,7 @@
         "totale": {
           "iscritti": 122,
           "da_ads": 109,
-          "spesa": 2125.53,
+          "spesa": 2125.54,
           "spesa_inserzioni": 0.0,
           "costo_per_iscritto": 19.5,
           "spesa_zero_iscritti": 0.0,
@@ -3583,7 +3595,7 @@
         "letture": [
           "Porta più iscritti: «unica-11-antiriciclaggio», 29 su 109 arrivati dalla pubblicità (27%), senza spesa in questa edizione.",
           "Nessuna pubblicità con iscritti e spesa da confrontare.",
-          "Nessuna spesa su pubblicità con 0 iscritti: tutti i 2.125,53 € sono andati a pubblicità che hanno portato iscritti."
+          "Nessuna spesa su pubblicità con 0 iscritti: tutti i 2.125,54 € sono andati a pubblicità che hanno portato iscritti."
         ]
       },
       {
@@ -3674,6 +3686,22 @@
           },
           {
             "tipo": "ads",
+            "chiave": "unica-07-fatture-estere",
+            "utm_content": "unica-07-fatture-estere",
+            "nome": "unica-07-fatture-estere",
+            "inserzioni": [],
+            "campagne": [],
+            "dal": null,
+            "al": null,
+            "spesa": 0.0,
+            "iscritti": 2,
+            "costo_per_iscritto": null,
+            "lead_meta": 0,
+            "attiva_ora": false,
+            "nota": "link non trovato tra le inserzioni Meta lette"
+          },
+          {
+            "tipo": "ads",
             "chiave": "unica-03-email",
             "utm_content": "unica-03-email",
             "nome": "unica-03-email",
@@ -3693,22 +3721,6 @@
             "chiave": "unica-02-estratti-conto",
             "utm_content": "unica-02-estratti-conto",
             "nome": "unica-02-estratti-conto",
-            "inserzioni": [],
-            "campagne": [],
-            "dal": null,
-            "al": null,
-            "spesa": 0.0,
-            "iscritti": 2,
-            "costo_per_iscritto": null,
-            "lead_meta": 0,
-            "attiva_ora": false,
-            "nota": "link non trovato tra le inserzioni Meta lette"
-          },
-          {
-            "tipo": "ads",
-            "chiave": "unica-07-fatture-estere",
-            "utm_content": "unica-07-fatture-estere",
-            "nome": "unica-07-fatture-estere",
             "inserzioni": [],
             "campagne": [],
             "dal": null,
@@ -3832,22 +3844,6 @@
           },
           {
             "tipo": "ads",
-            "chiave": "unica-03-email",
-            "utm_content": "unica-03-email",
-            "nome": "unica-03-email",
-            "inserzioni": [],
-            "campagne": [],
-            "dal": null,
-            "al": null,
-            "spesa": 0.0,
-            "iscritti": 7,
-            "costo_per_iscritto": null,
-            "lead_meta": 0,
-            "attiva_ora": false,
-            "nota": "link non trovato tra le inserzioni Meta lette"
-          },
-          {
-            "tipo": "ads",
             "chiave": "unica-07-fatture-estere",
             "utm_content": "unica-07-fatture-estere",
             "nome": "unica-07-fatture-estere",
@@ -3864,15 +3860,15 @@
           },
           {
             "tipo": "ads",
-            "chiave": "unica-12-banche",
-            "utm_content": "unica-12-banche",
-            "nome": "unica-12-banche",
+            "chiave": "unica-03-email",
+            "utm_content": "unica-03-email",
+            "nome": "unica-03-email",
             "inserzioni": [],
             "campagne": [],
             "dal": null,
             "al": null,
             "spesa": 0.0,
-            "iscritti": 3,
+            "iscritti": 7,
             "costo_per_iscritto": null,
             "lead_meta": 0,
             "attiva_ora": false,
@@ -3896,9 +3892,25 @@
           },
           {
             "tipo": "ads",
-            "chiave": "unica-02-estratti-conto",
-            "utm_content": "unica-02-estratti-conto",
-            "nome": "unica-02-estratti-conto",
+            "chiave": "unica-12-banche",
+            "utm_content": "unica-12-banche",
+            "nome": "unica-12-banche",
+            "inserzioni": [],
+            "campagne": [],
+            "dal": null,
+            "al": null,
+            "spesa": 0.0,
+            "iscritti": 3,
+            "costo_per_iscritto": null,
+            "lead_meta": 0,
+            "attiva_ora": false,
+            "nota": "link non trovato tra le inserzioni Meta lette"
+          },
+          {
+            "tipo": "ads",
+            "chiave": "unica-davide-gestionali",
+            "utm_content": "unica-davide-gestionali",
+            "nome": "unica-davide-gestionali",
             "inserzioni": [],
             "campagne": [],
             "dal": null,
@@ -3912,9 +3924,9 @@
           },
           {
             "tipo": "ads",
-            "chiave": "unica-davide-gestionali",
-            "utm_content": "unica-davide-gestionali",
-            "nome": "unica-davide-gestionali",
+            "chiave": "unica-02-estratti-conto",
+            "utm_content": "unica-02-estratti-conto",
+            "nome": "unica-02-estratti-conto",
             "inserzioni": [],
             "campagne": [],
             "dal": null,
@@ -4330,9 +4342,9 @@
           },
           {
             "tipo": "ads",
-            "chiave": "foto-niente-teoria",
-            "utm_content": "foto-niente-teoria",
-            "nome": "foto-niente-teoria",
+            "chiave": "davide-ai-gia-pronta-20261026",
+            "utm_content": "davide-ai-gia-pronta-20261026",
+            "nome": "davide-ai-gia-pronta-20261026",
             "inserzioni": [],
             "campagne": [],
             "dal": null,
@@ -4346,9 +4358,9 @@
           },
           {
             "tipo": "ads",
-            "chiave": "davide-ai-gia-pronta-20261026",
-            "utm_content": "davide-ai-gia-pronta-20261026",
-            "nome": "davide-ai-gia-pronta-20261026",
+            "chiave": "foto-niente-teoria",
+            "utm_content": "foto-niente-teoria",
+            "nome": "foto-niente-teoria",
             "inserzioni": [],
             "campagne": [],
             "dal": null,
@@ -4421,6 +4433,22 @@
           },
           {
             "tipo": "ads",
+            "chiave": "davide-f24-solleciti-20261026",
+            "utm_content": "davide-f24-solleciti-20261026",
+            "nome": "davide-f24-solleciti-20261026",
+            "inserzioni": [],
+            "campagne": [],
+            "dal": null,
+            "al": null,
+            "spesa": 0.0,
+            "iscritti": 1,
+            "costo_per_iscritto": null,
+            "lead_meta": 0,
+            "attiva_ora": false,
+            "nota": "link non trovato tra le inserzioni Meta lette"
+          },
+          {
+            "tipo": "ads",
             "chiave": "foto-gestionale",
             "utm_content": "foto-gestionale",
             "nome": "foto-gestionale",
@@ -4440,22 +4468,6 @@
             "chiave": "davide-avvisi-bonari-rate-20261026",
             "utm_content": "davide-avvisi-bonari-rate-20261026",
             "nome": "davide-avvisi-bonari-rate-20261026",
-            "inserzioni": [],
-            "campagne": [],
-            "dal": null,
-            "al": null,
-            "spesa": 0.0,
-            "iscritti": 1,
-            "costo_per_iscritto": null,
-            "lead_meta": 0,
-            "attiva_ora": false,
-            "nota": "link non trovato tra le inserzioni Meta lette"
-          },
-          {
-            "tipo": "ads",
-            "chiave": "davide-f24-solleciti-20261026",
-            "utm_content": "davide-f24-solleciti-20261026",
-            "nome": "davide-f24-solleciti-20261026",
             "inserzioni": [],
             "campagne": [],
             "dal": null,
@@ -6176,7 +6188,7 @@
       "totale": {
         "iscritti": 1090,
         "da_ads": 995,
-        "spesa": 9585.86,
+        "spesa": 9585.87,
         "costo_per_iscritto": 9.63,
         "spesa_zero_iscritti": 44.02,
         "pubblicita": 77
@@ -6184,13 +6196,13 @@
       "letture": [
         "Porta più iscritti: «Video AI F24 voce Eleven», 142 su 995 arrivati dalla pubblicità (14%), 2,91 € l'uno.",
         "Costa di più per iscritto: «SENZA DATA stile Sibill 2B Ti dico cosa NON fa», 28,93 € a iscritto (1 iscritto con 28,93 €).",
-        "Spesa andata a pubblicità con 0 iscritti: 44,02 € su 9.585,86 € (0%), in 23 pubblicità (le più care: «stile Sibill B» 7,77 €, «SENZA DATA Il cliente chiama attore AI» 7,42 €, «F24 Davide vero (girato 06-10) con data» 6,08 €)."
+        "Spesa andata a pubblicità con 0 iscritti: 44,02 € su 9.585,87 € (0%), in 23 pubblicità (le più care: «stile Sibill B» 7,77 €, «SENZA DATA Il cliente chiama attore AI» 7,42 €, «F24 Davide vero (girato 06-10) con data» 6,08 €)."
       ]
     }
   },
   "avvisi": [
     "manca la lettura Meta per gruppo di inserzioni (in/meta-adset-giorni.json): la spesa del webinar include anche i gruppi per le chiamate",
-    "la somma dei giorni Meta (9585.86 €) non coincide col totale (9587.37 €): la spesa per edizione potrebbe essere incompleta",
+    "la somma dei giorni Meta (9585.87 €) non coincide col totale (9587.44 €): la spesa per edizione potrebbe essere incompleta",
     "spesa giorno per giorno incompleta per l'inserzione «[CODEX] AUTO2 v1 PRINCIPALE 2026-10-04 SENZA DATA»: rileggila (Passo 2-quater, comando piano)",
     "spesa giorno per giorno incompleta per l'inserzione «RISERVA SENZA DATA F24 testo di settembre»: rileggila (Passo 2-quater, comando piano)",
     "spesa giorno per giorno incompleta per l'inserzione «SENZA DATA Davide vero gestionali (in auto, 06-10)»: rileggila (Passo 2-quater, comando piano)",
@@ -6218,7 +6230,7 @@
     "spesa giorno per giorno incompleta per l'inserzione «[CODEX] 2026-10-26 WORKSHOP | 10 Accanto al gestionale»: rileggila (Passo 2-quater, comando piano)",
     "spesa giorno per giorno incompleta per l'inserzione «[CODEX] 2026-10-26 WORKSHOP | 11 Antiriciclaggio»: rileggila (Passo 2-quater, comando piano)",
     "spesa giorno per giorno incompleta per l'inserzione «[CODEX] 2026-10-26 WORKSHOP | 01 F24 e solleciti»: rileggila (Passo 2-quater, comando piano)",
-    "spesa per inserzione dell'edizione 10/12 (0.0 €) diversa da quella delle campagne (2125.53 €): rileggi le inserzioni (Passo 2-quater)",
+    "spesa per inserzione dell'edizione 10/12 (0.0 €) diversa da quella delle campagne (2125.54 €): rileggi le inserzioni (Passo 2-quater)",
     "spesa per inserzione dell'edizione 26/11 (0.0 €) diversa da quella delle campagne (2090.43 €): rileggi le inserzioni (Passo 2-quater)",
     "spesa per inserzione dell'edizione 12/11 (0.0 €) diversa da quella delle campagne (2066.91 €): rileggi le inserzioni (Passo 2-quater)",
     "spesa per inserzione dell'edizione 29/10 (293.01 €) diversa da quella delle campagne (1093.41 €): rileggi le inserzioni (Passo 2-quater)"
