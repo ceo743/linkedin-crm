@@ -1,12 +1,12 @@
 {
-  "aggiornato": "2026-12-12T09:02:39+01:00",
+  "aggiornato": "2026-12-13T07:28:11+01:00",
   "workshop": {
     "nome": "Workshop Commercialisti",
     "sottotitolo": "Webinar gratuito su Zoom, un'edizione ogni 15 giorni",
     "data_evento": "2027-01-21",
     "data_evento_it": "21 gennaio 2027",
     "ora_evento": "18:00",
-    "giorni_mancanti": 40,
+    "giorni_mancanti": 39,
     "iniziato": false,
     "landing": "https://commercialisti.davidecaiazzo.it/",
     "foglio": "https://docs.google.com/spreadsheets/d/1vPM-gHNN3CuocFF3nEwpcwrKv4ND8nZHtrDdWBD17fs/edit"
@@ -28,7 +28,7 @@
     "lead_meta": 0,
     "utm_conferma": 0,
     "utm_altra_edizione": 0,
-    "raccolta_al": "2026-12-12",
+    "raccolta_al": "2026-12-13",
     "giorni_pubblicita": 0,
     "meta": {
       "spesa": 0,
@@ -74,7 +74,7 @@
         "costo_lead_meta": 3.57
       },
       "a_parita": {
-        "fino_al": "2026-08-21",
+        "fino_al": "2026-08-22",
         "iscritti": 2,
         "da_ads": 0,
         "spesa": 0
@@ -111,7 +111,7 @@
         "costo_lead_meta": 8.51
       },
       "a_parita": {
-        "fino_al": "2026-09-05",
+        "fino_al": "2026-09-06",
         "iscritti": 0,
         "da_ads": 0,
         "spesa": 0
@@ -148,7 +148,7 @@
         "costo_lead_meta": 28.77
       },
       "a_parita": {
-        "fino_al": "2026-09-19",
+        "fino_al": "2026-09-20",
         "iscritti": 0,
         "da_ads": 0,
         "spesa": 0
@@ -185,7 +185,7 @@
         "costo_lead_meta": null
       },
       "a_parita": {
-        "fino_al": "2026-10-03",
+        "fino_al": "2026-10-04",
         "iscritti": 0,
         "da_ads": 0,
         "spesa": 0
@@ -222,7 +222,7 @@
         "costo_lead_meta": null
       },
       "a_parita": {
-        "fino_al": "2026-10-17",
+        "fino_al": "2026-10-18",
         "iscritti": 0,
         "da_ads": 0,
         "spesa": 0
@@ -259,7 +259,7 @@
         "costo_lead_meta": null
       },
       "a_parita": {
-        "fino_al": "2026-10-31",
+        "fino_al": "2026-11-01",
         "iscritti": 0,
         "da_ads": 0,
         "spesa": 0
@@ -282,7 +282,7 @@
       "lead_meta": 0,
       "utm_conferma": 0,
       "utm_altra_edizione": 0,
-      "raccolta_al": "2026-12-12",
+      "raccolta_al": "2026-12-13",
       "giorni_pubblicita": 0,
       "meta": {
         "spesa": 0,
@@ -401,7 +401,7 @@
   },
   "spesa": {
     "oggi": 0.0,
-    "ieri": 0,
+    "ieri": 0.0,
     "totale": 9587.44,
     "tetto": null,
     "residuo": null,
@@ -429,11 +429,10 @@
       "costo_lead_meta": null
     },
     "ieri": {
-      "spesa": 0,
+      "spesa": 0.0,
       "impressions": 0,
       "reach": 0,
       "frequency": null,
-      "campagne_sommate": 0,
       "click": 0,
       "ctr": null,
       "cpc": null,
@@ -3389,6 +3388,19 @@
       "cumulato_edizione": 0,
       "spesa": 0.0,
       "per_edizione": {}
+    },
+    {
+      "data": "2026-12-13",
+      "etichetta": "13/12",
+      "iscritti": 0,
+      "ads": 0,
+      "email": 0,
+      "diretti": 0,
+      "cumulato": 1090,
+      "edizione": "2027-01-21",
+      "cumulato_edizione": 0,
+      "spesa": 0.0,
+      "per_edizione": {}
     }
   ],
   "pubblicita": {
@@ -3686,22 +3698,6 @@
           },
           {
             "tipo": "ads",
-            "chiave": "unica-03-email",
-            "utm_content": "unica-03-email",
-            "nome": "unica-03-email",
-            "inserzioni": [],
-            "campagne": [],
-            "dal": null,
-            "al": null,
-            "spesa": 0.0,
-            "iscritti": 2,
-            "costo_per_iscritto": null,
-            "lead_meta": 0,
-            "attiva_ora": false,
-            "nota": "link non trovato tra le inserzioni Meta lette"
-          },
-          {
-            "tipo": "ads",
             "chiave": "unica-02-estratti-conto",
             "utm_content": "unica-02-estratti-conto",
             "nome": "unica-02-estratti-conto",
@@ -3721,6 +3717,22 @@
             "chiave": "unica-07-fatture-estere",
             "utm_content": "unica-07-fatture-estere",
             "nome": "unica-07-fatture-estere",
+            "inserzioni": [],
+            "campagne": [],
+            "dal": null,
+            "al": null,
+            "spesa": 0.0,
+            "iscritti": 2,
+            "costo_per_iscritto": null,
+            "lead_meta": 0,
+            "attiva_ora": false,
+            "nota": "link non trovato tra le inserzioni Meta lette"
+          },
+          {
+            "tipo": "ads",
+            "chiave": "unica-03-email",
+            "utm_content": "unica-03-email",
+            "nome": "unica-03-email",
             "inserzioni": [],
             "campagne": [],
             "dal": null,
@@ -3844,9 +3856,9 @@
           },
           {
             "tipo": "ads",
-            "chiave": "unica-03-email",
-            "utm_content": "unica-03-email",
-            "nome": "unica-03-email",
+            "chiave": "unica-07-fatture-estere",
+            "utm_content": "unica-07-fatture-estere",
+            "nome": "unica-07-fatture-estere",
             "inserzioni": [],
             "campagne": [],
             "dal": null,
@@ -3860,9 +3872,9 @@
           },
           {
             "tipo": "ads",
-            "chiave": "unica-07-fatture-estere",
-            "utm_content": "unica-07-fatture-estere",
-            "nome": "unica-07-fatture-estere",
+            "chiave": "unica-03-email",
+            "utm_content": "unica-03-email",
+            "nome": "unica-03-email",
             "inserzioni": [],
             "campagne": [],
             "dal": null,
