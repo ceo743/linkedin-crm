@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-22T07:15:35+01:00",
+ "aggiornato": "2026-12-21T17:24:22+01:00",
  "regola": "Solo ruolo e zona, MAI nome, cognome o email: la pagina e' pubblica (regola JARVIS del 14/07/2026). I nomi veri stanno solo in Gmail (campo gmail_thread).",
  "feedback": [
   {
@@ -354,6 +354,23 @@
    ],
    "risposto": true,
    "gmail_thread": "1a1f9c1600c6d58e"
+  },
+  {
+   "data": "2026-12-21",
+   "chi": "Commercialista · provincia di Prato · usa TeamSystem",
+   "chiede": [
+    "Scadenze F24: email al cliente per autorizzare l'addebito e solleciti",
+    "Rateazioni degli avvisi bonari e relative scadenze",
+    "Controllo di avvisi, cartelle e rateazioni"
+   ],
+   "temi": [
+    "F24",
+    "Scadenze",
+    "Avvisi bonari e rateazioni",
+    "Email e WhatsApp"
+   ],
+   "risposto": false,
+   "gmail_thread": "1a29814359a82f3e"
   }
  ]
 }
