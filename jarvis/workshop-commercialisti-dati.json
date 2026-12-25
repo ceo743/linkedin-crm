@@ -1,12 +1,12 @@
 {
-  "aggiornato": "2026-12-24T11:05:51+01:00",
+  "aggiornato": "2026-12-25T07:30:43+01:00",
   "workshop": {
     "nome": "Workshop Commercialisti",
     "sottotitolo": "Webinar gratuito su Zoom, un'edizione ogni 15 giorni",
     "data_evento": "2027-01-21",
     "data_evento_it": "21 gennaio 2027",
     "ora_evento": "18:00",
-    "giorni_mancanti": 28,
+    "giorni_mancanti": 27,
     "iniziato": false,
     "landing": "https://commercialisti.davidecaiazzo.it/",
     "foglio": "https://docs.google.com/spreadsheets/d/1vPM-gHNN3CuocFF3nEwpcwrKv4ND8nZHtrDdWBD17fs/edit"
@@ -19,16 +19,16 @@
     "ora": "18:00",
     "stato": "corrente",
     "raccolta_dal": "2026-12-11",
-    "iscritti": 68,
-    "da_ads": 55,
+    "iscritti": 71,
+    "da_ads": 58,
     "da_email": 2,
     "diretti": 11,
     "spesa": 530.49,
-    "costo_per_iscritto": 9.65,
+    "costo_per_iscritto": 9.15,
     "lead_meta": 0,
     "utm_conferma": 0,
     "utm_altra_edizione": 0,
-    "raccolta_al": "2026-12-24",
+    "raccolta_al": "2026-12-25",
     "giorni_pubblicita": 7,
     "meta": {
       "spesa": 530.49,
@@ -74,8 +74,8 @@
         "costo_lead_meta": 3.57
       },
       "a_parita": {
-        "fino_al": "2026-09-02",
-        "iscritti": 8,
+        "fino_al": "2026-09-03",
+        "iscritti": 9,
         "da_ads": 0,
         "spesa": 0
       }
@@ -111,7 +111,7 @@
         "costo_lead_meta": 8.51
       },
       "a_parita": {
-        "fino_al": "2026-09-17",
+        "fino_al": "2026-09-18",
         "iscritti": 0,
         "da_ads": 0,
         "spesa": 0
@@ -148,7 +148,7 @@
         "costo_lead_meta": 28.77
       },
       "a_parita": {
-        "fino_al": "2026-10-01",
+        "fino_al": "2026-10-02",
         "iscritti": 0,
         "da_ads": 0,
         "spesa": 0
@@ -185,7 +185,7 @@
         "costo_lead_meta": null
       },
       "a_parita": {
-        "fino_al": "2026-10-15",
+        "fino_al": "2026-10-16",
         "iscritti": 0,
         "da_ads": 0,
         "spesa": 0
@@ -222,7 +222,7 @@
         "costo_lead_meta": null
       },
       "a_parita": {
-        "fino_al": "2026-10-29",
+        "fino_al": "2026-10-30",
         "iscritti": 0,
         "da_ads": 0,
         "spesa": 0
@@ -259,7 +259,7 @@
         "costo_lead_meta": null
       },
       "a_parita": {
-        "fino_al": "2026-11-12",
+        "fino_al": "2026-11-13",
         "iscritti": 0,
         "da_ads": 0,
         "spesa": 0
@@ -273,16 +273,16 @@
       "ora": "18:00",
       "stato": "corrente",
       "raccolta_dal": "2026-12-11",
-      "iscritti": 68,
-      "da_ads": 55,
+      "iscritti": 71,
+      "da_ads": 58,
       "da_email": 2,
       "diretti": 11,
       "spesa": 530.49,
-      "costo_per_iscritto": 9.65,
+      "costo_per_iscritto": 9.15,
       "lead_meta": 0,
       "utm_conferma": 0,
       "utm_altra_edizione": 0,
-      "raccolta_al": "2026-12-24",
+      "raccolta_al": "2026-12-25",
       "giorni_pubblicita": 7,
       "meta": {
         "spesa": 530.49,
@@ -379,9 +379,9 @@
     }
   ],
   "iscritti": {
-    "totali": 1146,
+    "totali": 1149,
     "unici_edizioni_passate": 924,
-    "unici_con_edizione_corrente": 978,
+    "unici_con_edizione_corrente": 979,
     "edizione_corrente_dei_conteggi": "2027-01-21",
     "unici_per_edizione_passata": {
       "2026-09-30": 268,
@@ -391,12 +391,12 @@
       "2026-11-26": 144,
       "2026-12-10": 117
     },
-    "oggi": 6,
-    "ieri": 6,
-    "da_ads": 1050,
+    "oggi": 0,
+    "ieri": 9,
+    "da_ads": 1053,
     "da_email": 18,
     "diretti": 78,
-    "righe_di_prova_escluse": 19,
+    "righe_di_prova_escluse": 22,
     "primo_iscritto": "2026-08-19"
   },
   "spesa": {
@@ -409,10 +409,10 @@
     "campagne": 5
   },
   "costo_per_iscritto": {
-    "oggi": 0.0,
+    "oggi": null,
     "ieri": 0.0,
-    "totale": 9.64,
-    "edizione_corrente": 9.65,
+    "totale": 9.61,
+    "edizione_corrente": 9.15,
     "nota": "spesa Meta divisa per gli iscritti col tracciamento ads (utm_source=meta / utm_medium=paid) presenti sul foglio"
   },
   "meta": {
@@ -458,8 +458,8 @@
     {
       "chiave": "ads",
       "label": "Meta Ads",
-      "iscritti": 1050,
-      "quota": 91.62
+      "iscritti": 1053,
+      "quota": 91.64
     },
     {
       "chiave": "email",
@@ -471,44 +471,44 @@
       "chiave": "diretti",
       "label": "Diretti / non tracciati",
       "iscritti": 78,
-      "quota": 6.81
+      "quota": 6.79
     }
   ],
   "dettaglio_contenuti": [
     {
       "fonte": "ads",
       "utm_content": "unica-04-avvisi-bonari",
-      "iscritti": 140,
-      "iscritti_edizione_corrente": 20,
+      "iscritti": 141,
+      "iscritti_edizione_corrente": 21,
       "per_edizione": {
         "2026-11-12": 72,
         "2026-11-26": 28,
         "2026-12-10": 20,
-        "2027-01-21": 20
+        "2027-01-21": 21
       }
     },
     {
       "fonte": "ads",
       "utm_content": "unica-10-gestionale",
-      "iscritti": 66,
-      "iscritti_edizione_corrente": 14,
+      "iscritti": 67,
+      "iscritti_edizione_corrente": 15,
       "per_edizione": {
         "2026-11-12": 12,
         "2026-11-26": 15,
         "2026-12-10": 25,
-        "2027-01-21": 14
+        "2027-01-21": 15
       }
     },
     {
       "fonte": "ads",
       "utm_content": "unica-09-ai-pronta",
-      "iscritti": 83,
-      "iscritti_edizione_corrente": 13,
+      "iscritti": 84,
+      "iscritti_edizione_corrente": 14,
       "per_edizione": {
         "2026-11-12": 11,
         "2026-11-26": 42,
         "2026-12-10": 17,
-        "2027-01-21": 13
+        "2027-01-21": 14
       }
     },
     {
@@ -3603,22 +3603,35 @@
     {
       "data": "2026-12-24",
       "etichetta": "24/12",
-      "iscritti": 6,
-      "ads": 6,
+      "iscritti": 9,
+      "ads": 9,
       "email": 0,
       "diretti": 0,
-      "cumulato": 1146,
+      "cumulato": 1149,
       "edizione": "2027-01-21",
-      "cumulato_edizione": 56,
+      "cumulato_edizione": 59,
       "spesa": 0.0,
       "per_edizione": {
         "2027-01-21": {
-          "iscritti": 6,
-          "ads": 6,
+          "iscritti": 9,
+          "ads": 9,
           "email": 0,
           "diretti": 0
         }
       }
+    },
+    {
+      "data": "2026-12-25",
+      "etichetta": "25/12",
+      "iscritti": 0,
+      "ads": 0,
+      "email": 0,
+      "diretti": 0,
+      "cumulato": 1149,
+      "edizione": "2027-01-21",
+      "cumulato_edizione": 59,
+      "spesa": 0.0,
+      "per_edizione": {}
     }
   ],
   "pubblicita": {
@@ -3652,8 +3665,8 @@
             "dal": "2026-12-15",
             "al": "2026-12-21",
             "spesa": 170.13,
-            "iscritti": 20,
-            "costo_per_iscritto": 8.51,
+            "iscritti": 21,
+            "costo_per_iscritto": 8.1,
             "lead_meta": 15,
             "attiva_ora": true,
             "nota": null
@@ -3678,8 +3691,8 @@
             "dal": "2026-12-15",
             "al": "2026-12-21",
             "spesa": 129.07,
-            "iscritti": 14,
-            "costo_per_iscritto": 9.22,
+            "iscritti": 15,
+            "costo_per_iscritto": 8.6,
             "lead_meta": 8,
             "attiva_ora": true,
             "nota": null
@@ -3704,8 +3717,8 @@
             "dal": "2026-12-15",
             "al": "2026-12-21",
             "spesa": 122.83,
-            "iscritti": 13,
-            "costo_per_iscritto": 9.45,
+            "iscritti": 14,
+            "costo_per_iscritto": 8.77,
             "lead_meta": 8,
             "attiva_ora": true,
             "nota": null
@@ -3908,17 +3921,17 @@
           }
         ],
         "totale": {
-          "iscritti": 68,
-          "da_ads": 55,
+          "iscritti": 71,
+          "da_ads": 58,
           "spesa": 530.49,
           "spesa_inserzioni": 530.49,
-          "costo_per_iscritto": 9.65,
+          "costo_per_iscritto": 9.15,
           "spesa_zero_iscritti": 14.84,
           "pubblicita": 10,
           "pubblicita_con_spesa": 10
         },
         "letture": [
-          "Porta più iscritti: «(CLAUDE) W | 04 Avvisi bonari e rate», 20 su 55 arrivati dalla pubblicità (36%), 8,51 € l'uno.",
+          "Porta più iscritti: «(CLAUDE) W | 04 Avvisi bonari e rate», 21 su 58 arrivati dalla pubblicità (36%), 8,10 € l'uno.",
           "Costa di più per iscritto: «(CLAUDE) W | 06 Collaboratori e scadenze», 31,63 € a iscritto (1 iscritto con 31,63 €).",
           "Spesa andata a pubblicità con 0 iscritti: 14,84 € su 530,49 € (3%), in 5 pubblicità (le più care: «(CLAUDE) W | 07 Fatture estere» 8,27 €, «(CLAUDE) W | 03 Risposte alle email» 2,23 €, «(CLAUDE) W | 12 Banche e riconciliazione» 2,03 €)."
         ]
@@ -4027,9 +4040,9 @@
           },
           {
             "tipo": "ads",
-            "chiave": "unica-01-f24",
-            "utm_content": "unica-01-f24",
-            "nome": "(CLAUDE) W | 01 F24 e solleciti",
+            "chiave": "unica-07-fatture-estere",
+            "utm_content": "unica-07-fatture-estere",
+            "nome": "(CLAUDE) W | 07 Fatture estere",
             "inserzioni": [],
             "campagne": [],
             "dal": null,
@@ -4043,9 +4056,9 @@
           },
           {
             "tipo": "ads",
-            "chiave": "unica-07-fatture-estere",
-            "utm_content": "unica-07-fatture-estere",
-            "nome": "(CLAUDE) W | 07 Fatture estere",
+            "chiave": "unica-01-f24",
+            "utm_content": "unica-01-f24",
+            "nome": "(CLAUDE) W | 01 F24 e solleciti",
             "inserzioni": [],
             "campagne": [],
             "dal": null,
@@ -4176,9 +4189,9 @@
           },
           {
             "tipo": "ads",
-            "chiave": "unica-02-estratti-conto",
-            "utm_content": "unica-02-estratti-conto",
-            "nome": "unica-02-estratti-conto",
+            "chiave": "unica-07-fatture-estere",
+            "utm_content": "unica-07-fatture-estere",
+            "nome": "(CLAUDE) W | 07 Fatture estere",
             "inserzioni": [],
             "campagne": [],
             "dal": null,
@@ -4188,7 +4201,7 @@
             "costo_per_iscritto": null,
             "lead_meta": 0,
             "attiva_ora": false,
-            "nota": "link non trovato tra le inserzioni Meta lette"
+            "nota": "nessuna spesa in questa edizione: iscritti arrivati da un'inserzione già spenta"
           },
           {
             "tipo": "ads",
@@ -4208,9 +4221,9 @@
           },
           {
             "tipo": "ads",
-            "chiave": "unica-07-fatture-estere",
-            "utm_content": "unica-07-fatture-estere",
-            "nome": "(CLAUDE) W | 07 Fatture estere",
+            "chiave": "unica-02-estratti-conto",
+            "utm_content": "unica-02-estratti-conto",
+            "nome": "unica-02-estratti-conto",
             "inserzioni": [],
             "campagne": [],
             "dal": null,
@@ -4220,7 +4233,7 @@
             "costo_per_iscritto": null,
             "lead_meta": 0,
             "attiva_ora": false,
-            "nota": "nessuna spesa in questa edizione: iscritti arrivati da un'inserzione già spenta"
+            "nota": "link non trovato tra le inserzioni Meta lette"
           },
           {
             "tipo": "diretti",
@@ -4334,9 +4347,9 @@
           },
           {
             "tipo": "ads",
-            "chiave": "unica-03-email",
-            "utm_content": "unica-03-email",
-            "nome": "(CLAUDE) W | 03 Risposte alle email",
+            "chiave": "unica-07-fatture-estere",
+            "utm_content": "unica-07-fatture-estere",
+            "nome": "(CLAUDE) W | 07 Fatture estere",
             "inserzioni": [],
             "campagne": [],
             "dal": null,
@@ -4350,9 +4363,9 @@
           },
           {
             "tipo": "ads",
-            "chiave": "unica-07-fatture-estere",
-            "utm_content": "unica-07-fatture-estere",
-            "nome": "(CLAUDE) W | 07 Fatture estere",
+            "chiave": "unica-03-email",
+            "utm_content": "unica-03-email",
+            "nome": "(CLAUDE) W | 03 Risposte alle email",
             "inserzioni": [],
             "campagne": [],
             "dal": null,
@@ -4832,9 +4845,9 @@
           },
           {
             "tipo": "ads",
-            "chiave": "foto-niente-teoria",
-            "utm_content": "foto-niente-teoria",
-            "nome": "foto-niente-teoria",
+            "chiave": "davide-ai-gia-pronta-20261026",
+            "utm_content": "davide-ai-gia-pronta-20261026",
+            "nome": "davide-ai-gia-pronta-20261026",
             "inserzioni": [],
             "campagne": [],
             "dal": null,
@@ -4848,9 +4861,9 @@
           },
           {
             "tipo": "ads",
-            "chiave": "davide-ai-gia-pronta-20261026",
-            "utm_content": "davide-ai-gia-pronta-20261026",
-            "nome": "davide-ai-gia-pronta-20261026",
+            "chiave": "foto-niente-teoria",
+            "utm_content": "foto-niente-teoria",
+            "nome": "foto-niente-teoria",
             "inserzioni": [],
             "campagne": [],
             "dal": null,
@@ -4939,9 +4952,9 @@
           },
           {
             "tipo": "ads",
-            "chiave": "foto-gestionale",
-            "utm_content": "foto-gestionale",
-            "nome": "foto-gestionale",
+            "chiave": "davide-f24-solleciti-20261026",
+            "utm_content": "davide-f24-solleciti-20261026",
+            "nome": "davide-f24-solleciti-20261026",
             "inserzioni": [],
             "campagne": [],
             "dal": null,
@@ -4955,9 +4968,9 @@
           },
           {
             "tipo": "ads",
-            "chiave": "davide-f24-solleciti-20261026",
-            "utm_content": "davide-f24-solleciti-20261026",
-            "nome": "davide-f24-solleciti-20261026",
+            "chiave": "foto-gestionale",
+            "utm_content": "foto-gestionale",
+            "nome": "foto-gestionale",
             "inserzioni": [],
             "campagne": [],
             "dal": null,
@@ -6676,15 +6689,15 @@
     ],
     "tutte": {
       "totale": {
-        "iscritti": 1146,
-        "da_ads": 1050,
+        "iscritti": 1149,
+        "da_ads": 1053,
         "spesa": 10117.32,
-        "costo_per_iscritto": 9.64,
+        "costo_per_iscritto": 9.61,
         "spesa_zero_iscritti": 44.02,
         "pubblicita": 77
       },
       "letture": [
-        "Porta più iscritti: «Video AI F24 voce Eleven», 142 su 1050 arrivati dalla pubblicità (14%), 2,91 € l'uno.",
+        "Porta più iscritti: «Video AI F24 voce Eleven», 142 su 1053 arrivati dalla pubblicità (13%), 2,91 € l'uno.",
         "Costa di più per iscritto: «SENZA DATA stile Sibill 2B Ti dico cosa NON fa», 28,93 € a iscritto (1 iscritto con 28,93 €).",
         "Spesa andata a pubblicità con 0 iscritti: 44,02 € su 10.117,32 € (0%), in 23 pubblicità (le più care: «stile Sibill B» 7,77 €, «SENZA DATA Il cliente chiama attore AI» 7,42 €, «F24 Davide vero (girato 06-10) con data» 6,08 €)."
       ]
